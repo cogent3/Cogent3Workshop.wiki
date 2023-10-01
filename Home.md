@@ -1,4 +1,4 @@
-# Cogent3 Data Wrangling Workshop preceding Phylomania 2023
+# *Data Wrangling with Cogent3* Workshop 2023
 
 ## What will be covered in the workshop?
 
@@ -6,7 +6,7 @@ Great question! See [[Workshop Content]] for details on what will be covered.
 
 ## When is the workshop?
 
-November 21st, 12-5pm.
+November 21st, 12-5pm. This is the afternoon before the start of the Phylomania conference.
 
 ## Will the workshop be offered for remote participants?
 
@@ -14,7 +14,7 @@ We do not plan to do this. But if enough people indicate this is what they want,
 
 ## Registering for the workshop
 
-**Link to be added**
+Registration is free. Please [complete the registration form](https://forms.gle/cA4KF2YPp9aJr7Kg9).
 
 ## Physical location - where do I go?
 
