@@ -156,7 +156,7 @@ Get your IT department to install [Docker Desktop](https://www.docker.com/produc
 
 ### Installing Docker on macOS:
 
-Note: The following instructions are for installing Docker Desktop on macOS. MacOS users also have the option of using colima, which is a lighter weight container host that does not require a hypervisor.  If you'd prefer to use Colima instead, see the [Colima installation instructions](colima.md).
+Note: The following instructions are for installing Docker Desktop on macOS. MacOS users also have the option of using colima, which is a lighter weight container host that does not require a hypervisor.  If you'd prefer to use Colima instead, see the [Colima installation instructions](colima).
 
 1. **Download Docker Desktop for Mac**:
    Navigate to [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac/) and click on "Get Docker".
