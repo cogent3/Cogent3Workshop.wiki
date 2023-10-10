@@ -356,7 +356,7 @@ docker run  <command> <arguments>
 eg: To run a python script you created in your workspace directory in the container and then exit the container:
 
 ```sh
-docker run cogent3workshop python3 --rm -m example.phy
+docker run --rm cogent3workshop python -m example.py
 ```
 
 to run the container as an immediate terminal session that uses zsh as a shell and removes the container once the session is exited:
