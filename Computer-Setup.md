@@ -49,12 +49,12 @@ Get your IT department to install [Docker Desktop](https://www.docker.com/produc
 
 ### Installing Docker:
 
-1. **Enable Hyper-V**: Before installing Docker Desktop, ensure Hyper-V is enabled. Use PowerShell as an administrator:
+1. **Enable Hyper-V**: Before installing Docker Desktop, ensure Hyper-V is enabled. Use PowerShell as an **Administrator** and run the following command:
    `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All`
 
 2. **Download Docker Desktop**: Visit the [Docker Desktop for Windows download page](https://www.docker.com/products/docker-desktop).
 
-3. **Install Docker Desktop**: Follow the on-screen instructions in the installer. Docker will start automatically after installation.
+3. **Install Docker Desktop**: Follow the on-screen instructions in the installer. Docker will start automatically after installation.  This will require **Administrator** privileges.
 
 4. **Switch to WSL 2 (recommended)**: Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
 
@@ -110,6 +110,13 @@ Get your IT department to install [Docker Desktop](https://www.docker.com/produc
    `sudo systemctl start docker`
    `sudo systemctl enable docker`
 
+> Note: On Linux, the Docker daemon binds to a Unix socket instead of a TCP port. By default, that Unix socket is owned by the user root and other users can access it with sudo. For a non-root user to run Docker commands without sudo, the user must be added to the **docker** group.
+
+To add a user to the **docker** group:
+```sh
+sudo usermod -aG docker <username>
+```
+
 ### Installing Visual Studio Code on Linux:
 
 1. **Update your package manager**:
@@ -163,7 +170,7 @@ Note: The following instructions are for installing Docker Desktop on macOS. Mac
 
 2. **Install Docker**:
    - Open the downloaded `.dmg` file.
-   - Drag and drop the Docker.app into the Applications folder.
+   - Drag and drop the Docker.app into the Applications folder.  This may require **Administrator** privileges.
    - Double-click Docker.app to start Docker.
 
 3. **Verify Installation**:
