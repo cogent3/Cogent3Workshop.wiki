@@ -13,7 +13,7 @@ graph LR
   b[create DockerFile]
   c["`docker *build* -f DockerFile .`"]
   end
-  subgraph u["Use"]
+  subgraph u["`Use`"]
     d[docker run image]
     e[browse container remotely]
     f[Edit code inside container]
@@ -200,7 +200,7 @@ The following screen cast is on how to build a docker image for cogent3 on your 
 
 https://github.com/cogent3/Cogent3Workshop/assets/1835007/20e7ad50-d3aa-4c03-b0d8-5451ab6e1951
 
-## detailed instructions
+## Detailed instructions
 
 To begin ensure the docker daemon is running on your host OS.
 `docker info` should return information about your docker installation.
