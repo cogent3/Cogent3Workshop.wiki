@@ -16,8 +16,10 @@ Get [colima](https://github.com/abiosoft/colima) and [VS Code](https://code.visu
 
 # Using docker to 
 
-The following screen cast is on how to configure check your setup is correct.
+The following screen cast is on how to run docker on your machine and check your setup is correct.
 
-https://github.com/cogent3/Cogent3Workshop/assets/1835007/1e83de97-a425-456a-be96-878b113de787
+https://github.com/cogent3/Cogent3Workshop/assets/1835007/20e7ad50-d3aa-4c03-b0d8-5451ab6e1951
+
+
 
 
