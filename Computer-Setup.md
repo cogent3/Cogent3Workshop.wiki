@@ -364,6 +364,7 @@ to run the container as an immediate terminal session that uses zsh as a shell a
 ```sh
 docker run -it --rm cogent3workshop /usr/bin/zsh
 ```
+> Note: each of these will prevent the default run command of the container (starting a jupyter server) from running.
 
 ## Inside the Docker Container
 
