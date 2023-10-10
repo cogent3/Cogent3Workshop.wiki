@@ -14,18 +14,22 @@ graph LR
   c["`docker *build* -f DockerFile .`"]
   end
   subgraph u["`Use`"]
-    d[docker run image]
+    d["`docker *run* image`"]
     e[browse container remotely]
     f[Edit code inside container]
-    g[docker stop]
+    g["`docker *stop*`"]
     h["docker --rm (remove container)"]
+    i[loads workspace from the host OS]
+    j[writes workspace to the host OS]
   end
   a-->b-->c
   t---->u
-  d-->e
-  d-->f
-  e-->g
-  f-->g
+  i-->e
+  i-->f
+  e-->j
+  f-->j
+  d-->i
+  j-->g
   g-->h
 ```
 
