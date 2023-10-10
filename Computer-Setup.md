@@ -18,9 +18,10 @@ graph LR
     e[browse container remotely]
     f[Edit code inside container]
     g["`docker *stop*`"]
-    h["docker --rm (remove container)"]
-    i[loads workspace from the host OS]
-    j[writes workspace to the host OS]
+    h(("docker --rm 
+    (remove)"))
+    i[(loads workspace from the host OS)]
+    j[(writes workspace to the host OS)]
   end
   a-->b-->c
   t---->u
