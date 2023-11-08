@@ -40,6 +40,91 @@ graph LR
 Get your IT department to install [Docker Desktop](https://www.docker.com/products/docker-desktop) and [VS Code](https://code.visualstudio.com/download).
 
 <details>
+<summary><strong>Installing Docker and VS Code on macOS</strong></summary>
+
+### System Requirements:
+
+#### Docker:
+- Mac hardware must be a 2010 or newer model.
+- macOS must be version 10.14 or newer.
+- VirtualBox prior to version 4.3.30 must not be installed.
+
+#### Visual Studio Code:
+- macOS 10.10 or newer.
+
+### Installing Docker on macOS:
+
+MacOS users have 2 options for hosting docker containers, **Docker Desktop for Mac**, and **Colima**.  Docker Desktop for Mac is the most common option, but Colima is a lighter weight container host that does not require a hypervisor.  
+
+<details><summary>Docker Desktop for Mac installation instructions</summary> 
+
+---
+
+1. **Download Docker Desktop for Mac**:
+   Navigate to [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac/) and click on "Get Docker".
+
+2. **Install Docker**:
+   - Open the downloaded `.dmg` file.
+   - Drag and drop the Docker.app into the Applications folder.  This may require **Administrator** privileges.
+   - Double-click Docker.app to start Docker.
+
+3. **Verify Installation**:
+   - Click on the Docker icon in the top right menu bar.
+   - Select "About Docker" to check that you have the latest version.
+
+---
+</details>
+
+<details><summary>Colima installation instructions</summary> 
+
+---
+
+### Installing Colima on macOS:
+
+1. **Install Colima using Homebrew**:
+   
+   `brew install colima`
+
+2. **Initialize Colima with the Docker runtime**:
+   
+   `colima start --runtime docker`
+
+3. **Verify that Colima is running**:
+   
+   `colima status`
+
+With Colima installed and running, you can now use Docker commands as you normally would. Colima will handle the container runtime on macOS.
+
+> **Note**: Ensure you have Homebrew installed on your Mac before proceeding with the Colima installation. If not, you can install Homebrew by following the instructions at [brew.sh](https://brew.sh/).
+
+---
+
+</details>
+
+### Installing Visual Studio Code on macOS:
+
+1. **Download Visual Studio Code for Mac**:
+   Navigate to [VS Code for Mac](https://code.visualstudio.com/docs/?dv=osx) and click on "Download for Mac".
+
+2. **Install Visual Studio Code**:
+   - Open the downloaded `.zip` file.
+   - Drag and drop the Visual Studio Code.app into the Applications folder.
+
+3. **Open Visual Studio Code**:
+   - Navigate to your Applications folder and open Visual Studio Code.
+   - Optionally, drag the app icon to your dock for easier access in the future.
+
+4. **Install Essential Extensions**: Once installed, consider adding the following VS Code extensions:
+   - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+   - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+
+> **Note**: Ensure you have the necessary permissions to install applications on your Mac. If prompted, enter your macOS user password to allow installations.
+
+</details>
+
+
+<details>
 <summary><strong>Installing Docker and VS Code on Windows</strong></summary>
 
 ### System Requirements:
@@ -153,55 +238,6 @@ sudo usermod -aG docker <username>
 > **Note**: The above instructions are tailored for Ubuntu-based distributions. If you're using a different Linux distribution, you might need to adjust package manager commands accordingly (e.g., `yum` for CentOS or `dnf` for Fedora).
 </details>
 
-<details>
-<summary><strong>Installing Docker and VS Code on macOS</strong></summary>
-
-### System Requirements:
-
-#### Docker:
-- Mac hardware must be a 2010 or newer model.
-- macOS must be version 10.14 or newer.
-- VirtualBox prior to version 4.3.30 must not be installed.
-
-#### Visual Studio Code:
-- macOS 10.10 or newer.
-
-### Installing Docker on macOS:
-
-Note: The following instructions are for installing Docker Desktop on macOS. MacOS users also have the option of using colima, which is a lighter weight container host that does not require a hypervisor.  If you'd prefer to use Colima instead, see the [Colima installation instructions](colima).
-
-1. **Download Docker Desktop for Mac**:
-   Navigate to [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac/) and click on "Get Docker".
-
-2. **Install Docker**:
-   - Open the downloaded `.dmg` file.
-   - Drag and drop the Docker.app into the Applications folder.  This may require **Administrator** privileges.
-   - Double-click Docker.app to start Docker.
-
-3. **Verify Installation**:
-   - Click on the Docker icon in the top right menu bar.
-   - Select "About Docker" to check that you have the latest version.
-
-### Installing Visual Studio Code on macOS:
-
-1. **Download Visual Studio Code for Mac**:
-   Navigate to [VS Code for Mac](https://code.visualstudio.com/docs/?dv=osx) and click on "Download for Mac".
-
-2. **Install Visual Studio Code**:
-   - Open the downloaded `.zip` file.
-   - Drag and drop the Visual Studio Code.app into the Applications folder.
-
-3. **Open Visual Studio Code**:
-   - Navigate to your Applications folder and open Visual Studio Code.
-   - Optionally, drag the app icon to your dock for easier access in the future.
-
-4. **Install Essential Extensions**: Once installed, consider adding the following VS Code extensions:
-   - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-   - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
-
-> **Note**: Ensure you have the necessary permissions to install applications on your Mac. If prompted, enter your macOS user password to allow installations.
-</details>
 
 
 # Using docker
