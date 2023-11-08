@@ -9,6 +9,6 @@ https://github.com/cogent3/Cogent3Workshop/assets/1835007/20e7ad50-d3aa-4c03-b0d
 ## Detailed instructions
 
 * [Building a docker image](building-a-docker-image)
-* [Running a docker container](running a-docker-container)
+* [Running a docker container](running-a-docker-container)
 
 
