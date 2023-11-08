@@ -1,3 +1,3 @@
-(Home)[Home]
-(Computer setup)[Computer-Setup]
-(Workshop Content)[Workshop-Content]
+[Home](Home)
+[Computer setup](Computer-Setup)
+[Workshop Content](Workshop-Content)
