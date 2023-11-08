@@ -47,6 +47,16 @@ cogent3.__version__
 
 ![Jupyter Notebook from the browser](https://github.com/cogent3/Cogent3Workshop/assets/1835007/80178242-bf13-475e-b699-b312d7807a3c)
 
+## Naming containers
+
+By default containers are given random names, like `condescending_tesla`.  To explicitly name a container, add the following argument to the `docker run` command:
+
+```sh
+--name <container_name>
+```
+
+When referring to a container using docker command, you can use either the container ID or the container name.
+
 ## Stopping the container 
 
 To stop the container, press ctrl-c in the terminal where you started the container.  If you no longer have the terminal open, you can stop the container using the following commands:
@@ -72,3 +82,4 @@ To restart the container if you have stopped it, run the following command:
 ```sh
 docker start <container_id>
 ```
+
