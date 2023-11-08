@@ -1,8 +1,8 @@
 * [Home](Home)
 * [Computer setup](Computer-Setup)
   * [Configuring your environment](configuring-your-environment)
-    * [Installing Docker](installing-docker)
-    * [Installing VS Code](installing-vs-code)
+    * Installing Docker
+    * Installing VS Code
   * [Using docker](using-docker)
     * [Building a docker image](building-a-docker-image)
     * [Running a docker container](running-a-docker-container)
