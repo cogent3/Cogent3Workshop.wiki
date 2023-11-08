@@ -35,22 +35,19 @@ graph LR
 ```
 
 ## Configuring your environment
-### Installing docker 
 
 Get your IT department to install [Docker Desktop](https://www.docker.com/products/docker-desktop) and [VS Code](https://code.visualstudio.com/download).
 
+### Installing docker 
+
 <details>
-<summary><strong>Installing Docker and VS Code on macOS</strong></summary>
+<summary><strong>Installing Docker on macOS</strong></summary>
 
 ### System Requirements:
 
-#### Docker:
 - Mac hardware must be a 2010 or newer model.
 - macOS must be version 10.14 or newer.
 - VirtualBox prior to version 4.3.30 must not be installed.
-
-#### Visual Studio Code:
-- macOS 10.10 or newer.
 
 ### Installing Docker on macOS:
 
@@ -101,41 +98,19 @@ With Colima installed and running, you can now use Docker commands as you normal
 
 </details>
 
-### Installing Visual Studio Code on macOS:
-
-1. **Download Visual Studio Code for Mac**:
-   Navigate to [VS Code for Mac](https://code.visualstudio.com/docs/?dv=osx) and click on "Download for Mac".
-
-2. **Install Visual Studio Code**:
-   - Open the downloaded `.zip` file.
-   - Drag and drop the Visual Studio Code.app into the Applications folder.
-
-3. **Open Visual Studio Code**:
-   - Navigate to your Applications folder and open Visual Studio Code.
-   - Optionally, drag the app icon to your dock for easier access in the future.
-
-4. **Install Essential Extensions**: Once installed, consider adding the following VS Code extensions:
-   - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-   - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
-
 > **Note**: Ensure you have the necessary permissions to install applications on your Mac. If prompted, enter your macOS user password to allow installations.
 
 </details>
 
 
 <details>
-<summary><strong>Installing Docker and VS Code on Windows</strong></summary>
+<summary><strong>Installing Docker on Windows</strong></summary>
 
 ### System Requirements:
 
-#### Docker:
 - **Windows 10 64-bit**: Pro, Enterprise, or Education (Build 16299 or later). Hyper-V and Containers Windows features must be enabled for Docker Desktop.
 - **Windows 11**: Docker Desktop now supports Windows 11.
 - **WSL 2 backend**: Recommended for Docker on Windows. Requires Windows 10 Version 1903 or higher with Build 18362 or higher.
-
-#### Visual Studio Code:
-- **Windows**: Windows 7 (with .NET Framework 4.5.2), 8/8.1, or 10.
 
 ### Installing Docker:
 
@@ -148,33 +123,18 @@ With Colima installed and running, you can now use Docker commands as you normal
 
 4. **Switch to WSL 2 (recommended)**: Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
 
-### Installing Visual Studio Code:
-
-1. **Download VS Code**: Visit the [VS Code download page](https://code.visualstudio.com/download).
-
-2. **Install VS Code**: Follow the on-screen instructions in the installer.
-
-3. **Install Essential Extensions**: Once installed, consider adding the following VS Code extensions:
-   - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-   - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
-
 > **Note**: If you're using an older version of Windows or Windows 10 Home, you might need to use "Docker Toolbox" instead of Docker Desktop. However, Docker Desktop is the recommended version for newer systems, as it provides a more integrated and user-friendly experience.
 </details>
 <details>
-<summary><strong>Installing Docker and VS Code on Linux</strong></summary>
+<summary><strong>Installing Docker on Linux</strong></summary>
 
 ### System Requirements:
 
-#### Docker:
 - A 64-bit version of one of these Linux distributions:
   - Ubuntu (Bionic 18.04 or newer)
   - Debian (Stretch or newer)
   - CentOS (7 or newer)
   - Fedora (30 or newer)
-
-#### Visual Studio Code:
-- Most modern Linux distributions are supported.
 
 ### Installing Docker on Linux:
 
@@ -207,6 +167,67 @@ To add a user to the **docker** group:
 sudo usermod -aG docker <username>
 ```
 
+> **Note**: The above instructions are tailored for Ubuntu-based distributions. If you're using a different Linux distribution, you might need to adjust package manager commands accordingly (e.g., `yum` for CentOS or `dnf` for Fedora).
+</details>
+
+### Installing VS Code
+
+<details>
+<summary><strong>Installing VS Code on macOS</strong></summary>
+
+### System Requirements:
+
+- macOS 10.10 or newer.
+
+### Installing Visual Studio Code on macOS:
+
+1. **Download Visual Studio Code for Mac**:
+   Navigate to [VS Code for Mac](https://code.visualstudio.com/docs/?dv=osx) and click on "Download for Mac".
+
+2. **Install Visual Studio Code**:
+   - Open the downloaded `.zip` file.
+   - Drag and drop the Visual Studio Code.app into the Applications folder.
+
+3. **Open Visual Studio Code**:
+   - Navigate to your Applications folder and open Visual Studio Code.
+   - Optionally, drag the app icon to your dock for easier access in the future.
+
+4. **Install Essential Extensions**: Once installed, consider adding the following VS Code extensions:
+   - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+   - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+
+> **Note**: Ensure you have the necessary permissions to install applications on your Mac. If prompted, enter your macOS user password to allow installations.
+
+</details>
+
+
+<details>
+<summary><strong>Installing VS Code on Windows</strong></summary>
+
+### System Requirements:
+- **Windows**: Windows 7 (with .NET Framework 4.5.2), 8/8.1, or 10.
+
+### Installing Visual Studio Code:
+
+1. **Download VS Code**: Visit the [VS Code download page](https://code.visualstudio.com/download).
+
+2. **Install VS Code**: Follow the on-screen instructions in the installer.
+
+3. **Install Essential Extensions**: Once installed, consider adding the following VS Code extensions:
+   - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+   - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+   - [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+
+</details>
+<details>
+<summary><strong>Installing VS Code on Linux</strong></summary>
+
+### System Requirements:
+
+- Most modern Linux distributions are supported.
+
+
 ### Installing Visual Studio Code on Linux:
 
 1. **Update your package manager**:
@@ -237,7 +258,6 @@ sudo usermod -aG docker <username>
 
 > **Note**: The above instructions are tailored for Ubuntu-based distributions. If you're using a different Linux distribution, you might need to adjust package manager commands accordingly (e.g., `yum` for CentOS or `dnf` for Fedora).
 </details>
-
 
 
 # Using docker
