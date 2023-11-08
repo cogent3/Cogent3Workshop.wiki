@@ -10,6 +10,6 @@
     * [Connecting with VS Code](connecting-with-vs-code)
     * [Connecting with a browser](connecting-with-a-browser)
     * [Terminal mode](terminal-mode)
-  * [Docker resources]{docker-resources}
+  * [Docker resources](docker-resources)
 * [Workshop Content](Workshop-Content)
 
