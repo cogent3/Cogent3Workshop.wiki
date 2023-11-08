@@ -1,6 +1,4 @@
-## Connecting to the jupyter server running in a container from a browser 
-
-You can connect to the jupyter server from your host OS by browsing to [localhost:8888](localhost:8888).  You will need to enter the token displayed in the terminal when you started the container.
+You can connect to the jupyter server from a browser on your host OS by browsing to [localhost:8888](localhost:8888).  You will need to enter the token displayed in the terminal when you started the container.
 
 It will be in a line that looks like this
 `http://127.0.0.1:8888/tree?token=c9f817e64deb48b776ae74e6df6caede88a1a6e714448a23`
