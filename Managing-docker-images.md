@@ -31,3 +31,19 @@ It should take around 90s to build the image.  You can check that the image was 
 ```sh 
 docker images cogent3workshop
 ```
+
+## Cleaning Up
+
+To remove the Docker image you created, first find the image ID using:
+
+```sh
+docker images
+```
+
+Then, remove the image using:
+
+```sh
+docker rmi <image_id>
+```
+
+Replace `<IMAGE_ID>` with the ID of the image you want to remove.
