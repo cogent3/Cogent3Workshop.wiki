@@ -4,37 +4,6 @@ Our strategy for dealing with this is to encourage cogent3 users and developers 
 
 Docker is a container technology that is available for all major operating systems.  It is essentially a light weight version of linux isolated from your host OS.  We provide a docker configuration file that will build a container with all the software you need for the workshop.  
 
-Docker workflow
----------------
-```mermaid
-graph LR
-  subgraph t["`Configuration`"]
-  a[install docker host]
-  b[create DockerFile]
-  c["`docker *build* -f DockerFile .`"]
-  end
-  subgraph u["`Use`"]
-    d["`docker *run* image`"]
-    e[browse container remotely]
-    f[Edit code inside container]
-    g["`docker *stop*`"]
-    h(("docker --rm 
-    (remove)"))
-    i[(loads workspace from the host OS)]
-    j[(writes workspace to the host OS)]
-  end
-  a-->b-->c
-  t---->u
-  i-->e
-  i-->f
-  e-->j
-  f-->j
-  d-->i
-  j-->g
-  g-->h
-```
-
-
 
 
 
