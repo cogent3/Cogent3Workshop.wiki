@@ -2,6 +2,10 @@
 
 Get your IT department to install [Docker Desktop](https://www.docker.com/products/docker-desktop) and [VS Code](https://code.visualstudio.com/download).
 
+Note: Docker desktop is free for small businesses, personal use, education and non-commercial open source projects.  If you are a large business, you will need to purchase a license.
+
+You will be asked if you want to create a free account at Docker Hub (https://hub.docker.com/).  This is optional.  You will only need to create a dockerHub account if you want to share docker images you have built on dockerHub.  You will not need a dockerHub account for this workshop.
+
 ### Installing docker 
 
 <details>
@@ -75,15 +79,20 @@ With Colima installed and running, you can now use Docker commands as you normal
 - **Windows 10 64-bit**: Pro, Enterprise, or Education (Build 16299 or later). Hyper-V and Containers Windows features must be enabled for Docker Desktop.
 - **Windows 11**: Docker Desktop now supports Windows 11.
 - **WSL 2 backend**: Recommended for Docker on Windows. Requires Windows 10 Version 1903 or higher with Build 18362 or higher.
+- Requires administrator access to install
+- Docker Desktop can be run without administrator privileges, provided the user account is a member of the `docker-users` group.
+
 
 ### Installing Docker:
 
 1. **Enable Hyper-V**: Before installing Docker Desktop, ensure Hyper-V is enabled. Use PowerShell as an **Administrator** and run the following command:
    `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All`
 
-2. **Download Docker Desktop**: Visit the [Docker Desktop for Windows download page](https://www.docker.com/products/docker-desktop).
+2. **Download Docker Desktop**: Visit the [Install Docker Desktop for Windows page](https://docs.docker.com/desktop/install/windows-install/) and click on the button for **Docker Desktop for Windows** to download the installation.
 
-3. **Install Docker Desktop**: Follow the on-screen instructions in the installer. Docker will start automatically after installation.  This will require **Administrator** privileges.
+3. **Run the installer**.  Installation requires elevated privaledges, so you should see the UAC prompt unless you rand the installer as an administrator.  
+
+4. **Install Docker Desktop**: Follow the on-screen instructions in the installer. Docker will start automatically after installation.  This will require **Administrator** privileges.
 
 4. **Switch to WSL 2 (recommended)**: Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
 
