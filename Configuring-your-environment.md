@@ -26,16 +26,18 @@ MacOS users have 2 options for hosting docker containers, **Docker Desktop for M
 ---
 
 1. **Download Docker Desktop for Mac**:
-   Navigate to [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac/) and click on "Get Docker".
+   Navigate to [Docker Desktop for Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac/) and chose which "Docker Desktop for Mac" based on whether your device is using Apple silicon or Intel chips.
 
 2. **Install Docker**:
    - Open the downloaded `.dmg` file.
    - Drag and drop the Docker.app into the Applications folder.  This may require **Administrator** privileges.
    - Double-click Docker.app to start Docker.
 
-3. **Verify Installation**:
-   - Click on the Docker icon in the top right menu bar.
-   - Select "About Docker" to check that you have the latest version.
+3. Note you do not need to sign in to Docker Hub to use Docker Desktop.  You can click on "Skip for now" to skip this step.  A dockerHub account is not necessary for this workshop.  You can create one later if you ever want to publish docker images on dockerHub.
+
+4. **Verify Installation**:
+   - On the status bar at the bottom of the DockerDesktop window is you should see a version (eg: 4.24.2 is the current latest windows version) .
+   - If you click on the version number you will be taken to the "software updates" section of the settings screen.  Alternately you can click on the settings icon at the top right of the main window and then "software updates".  From this screen you can check if you require any updates
 
 ---
 </details>
