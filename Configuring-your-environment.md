@@ -6,13 +6,15 @@ Note: Docker desktop is free for small businesses, personal use, education and n
 
 When you install Docker you may be asked if you want to create a free account at Docker Hub (https://hub.docker.com/).  This is optional.You will not need a dockerHub account for this workshop.
 
-[[Install Docker]]
+### Tasks
+1. [[Install Docker]]
 
-[[Verify that docker is running]]
+2. [[Verify that docker is running]]
 
-[[Install VS Code]]
+3. [[Install VS Code]]
 
-[[Download the Cogent3 Workshop 2023 devcontainer]]
-[[Working with the Cogent3 Workshop 2023 isolated environment]]
+4. [[Download environment]]
+
+5. [[Working with Cogent3]]
 
 
