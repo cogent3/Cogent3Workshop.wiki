@@ -5,7 +5,7 @@
     * [[Verify that docker is running]]
     * [[Install VS Code]]
     * [[Download environment]]
-    * [[Working with the Cogent3]]
+    * [[Working with Cogent3]]
 
 
 * [[Workshop Content]]
