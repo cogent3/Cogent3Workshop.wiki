@@ -4,8 +4,8 @@
     * [[Install Docker]]
     * [[Verify that docker is running]]
     * [[Install VS Code]]
-    * [[Download the Cogent3 Workshop 2023 devcontainer]]
-    * [[Working with the Cogent3 Workshop 2023 isolated environment]]
+    * [[Download environment]]
+    * [[Working with the Cogent3]]
 
 
 * [[Workshop Content]]
