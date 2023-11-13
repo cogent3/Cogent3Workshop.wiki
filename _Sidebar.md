@@ -1,15 +1,12 @@
 * [Home](Home)
 * [Computer setup](Computer-Setup)
   * [Configuring your environment](configuring-your-environment)
-    * Installing Docker
-    * Installing VS Code
-  * [Using docker](using-docker)
-    * [Managing docker images](Managing-docker-images)
-    * [Running a docker container](running-a-docker-container)
-  * Using cogent3 in a docker container
-    * [Connecting with VS Code](connecting-with-vs-code)
-    * [Connecting with a browser](connecting-with-a-browser)
-    * [Terminal mode](terminal-mode)
-  * [Docker resources](docker-resources)
+    * [Install Docker](Install-Docker.md)
+    * [Verify that docker is running](Verify-docker.md)
+    * [Install VS Code](Install-VS-Code.md)
+    * [Download the Cogent3 Workshop 2023 devcontainer](Download-devcontainer.md)
+    * [Working with the Cogent3 Workshop 2023 isolated environment](Working-with-the-Cogent3-Workshop-2023-isolated-environment.md)
+
+
 * [Workshop Content](Workshop-Content)
 
