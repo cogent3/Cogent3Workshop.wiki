@@ -1,4 +1,4 @@
-### Installing VS Code
+### Install VS Code
 
 VS Code is a free, open source, cross platform code editor that is available for MacOS, Windows, and Linux.
 

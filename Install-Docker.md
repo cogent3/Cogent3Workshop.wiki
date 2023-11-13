@@ -1,4 +1,4 @@
-### Installing Docker Desktop
+### Install Docker
 
 Note you do not need to sign in to Docker Hub to use Docker Desktop.  You can click on "Skip for now" to skip the step where the Docker Desktop askes you to set up an account.  A dockerHub account is not necessary for this workshop.  You can create one later if you ever want to publish docker images on dockerHub.
 
@@ -59,4 +59,4 @@ sudo usermod -aG docker <username>
 
 ### Verifying that docker is setup
 
-Once you have Docker Desktop installed, you should [[Verify-that-docker-is-running]].
+Once you have Docker Desktop installed, you should [[Verify that docker is running]].
