@@ -1,6 +1,6 @@
-### Download the Cogent3 Workshop 2023 devcontainer
+### Download the Cogent3 Workshop 2023 environment
 
-Download the Cogent3 Workshop 2023 devcontainer from [Cogent3_Workshop_2023.zip](Cogent3_Workshop_2023.zip) and unzip it.
+Download the Cogent3 Workshop 2023 environment from [Cogent3_Workshop_2023.zip](Cogent3_Workshop_2023.zip) and unzip it.
 
 That will create a folder Cogent3_Workshop_2023 with the following files/directories:
 
