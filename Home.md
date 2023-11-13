@@ -6,7 +6,11 @@ Great question! See [[Workshop Content]] for details on what will be covered.
 
 ## When is the workshop?
 
-November 21st, 12-5pm. This is the afternoon before the start of the Phylomania conference.
+**The time:** November 21st 2023, 1-5pm. This is the afternoon before the start of the Phylomania conference.
+
+**The location:** Room 329, Maths and Physics, U. Tasmania (Sandy Bay campus).
+
+**Zoom link:** to be posted..
 
 ## Will the workshop be offered for remote participants?
 
