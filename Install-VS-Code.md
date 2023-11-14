@@ -71,3 +71,5 @@ VS Code is a free, open source, cross platform code editor that is available for
 > **Note**
 > The above instructions are tailored for Ubuntu-based distributions. If you're using a different Linux distribution, you might need to adjust package manager commands accordingly (e.g., `yum` for CentOS or `dnf` for Fedora).
 </details>
+
+Once VS Code is installed you are ready to [[Work with Cogent3]]
