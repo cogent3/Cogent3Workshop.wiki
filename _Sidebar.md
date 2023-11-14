@@ -6,6 +6,7 @@
     * [[Install VS Code]]
     * [[Download environment]]
     * [[Working with Cogent3]]
+    * [[Send files to your container]]
 
 
 * [[Workshop Content]]

@@ -4,15 +4,18 @@
 1. Select "Open Folder" from the File menu
 1. Navigate to the Cogent3_Workshop_2023 folder and select it
 1. Select "Open" to open the folder
-1. Select "Reopen in Container" when prompted, or from the Remote Explorer menu (the icon at the bottom left of the VS Code window that looks like **≶**)
+1. Select "Reopen in Container" when prompted, or if that times out you can invoke "reopen in container" from the Remote Explorer menu which can be invoked from the icon at the bottom left of the VS Code window that looks like **≶**.
+![[reopen_in_container.png]]
 1. VS Code will now build the container and install cogent3 and all of its dependencies.  This may take a few minutes (from 1 to 10 in our experience across a variety of laptops).  It should only be required the first time you open the container in VS Code.
-1. When the container is ready, you will see a terminal window open in VS Code.  The terminal prompt should identify that you are in the (C3) virtual environment
-1. You can now open the sample notebook by selecting it from the file explorer on the left of the VS Code window.  You can also create a new notebook by selecting "New Notebook" from the File menu.
+1. When the container is ready, you will see the remote status (see #1 below) change to Cogent3 Workshop. 
+![[container_ready.png]] 
+The terminal prompt should identify that you are in the (C3) virtual environment (see #2 below)
+![[container_opened.png]]
+1. You can now open the sample notebook by selecting it from the file explorer on the left of the VS Code window.  You can also create a new notebook by selecting "New Notebook" from the File menu.  When you load a notebook, VS code should select the Cogent3 Workshop kernel for you.  If it does not, you can select it from the kernel menu (see #3 above).
 1. Note that the sample notebook includes a cell that imports cogent3, and prints out it's version.  If you can run that cell without error, then you have successfully configured your environment and are ready for the workshop.
-![[container_notebook.jpg]]
+![[container_notebook.png]]
 
 ## Sending a file to your container
 
-Once inside the Docker container, you will be in the `/workspace` directory.  This is a bind mount to the `Cogent3_Workshop_2023` directory on your host machine.  Any files you create or edit in this directory will be available on your host machine, and vice versa.
+Now you can [[send files to your container]] to work with.
 
-So to copy files to your container to work with (data, python scripts, or jupyter notebooks), simply copy them to the `Cogent3_Workshop_2023` directory on your host OS and they will appear in the container.
