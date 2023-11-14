@@ -13,7 +13,7 @@ You will need to install [Docker Desktop](https://www.docker.com/products/docker
 
 3. [[Install VS Code]]
 
-4. [[Download environment]]
+4. [[Download the Cogent3 environment]]
 
 5. [[Working with Cogent3]]
 
