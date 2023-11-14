@@ -4,7 +4,7 @@
     * [[Install Docker]]
     * [[Verify that docker is running]]
     * [[Install VS Code]]
-    * [[Download environment]]
+    * [[Download the Cogent3 environment]]
     * [[Working with Cogent3]]
     * [[Send files to your container]]
 
