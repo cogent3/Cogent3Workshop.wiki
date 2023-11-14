@@ -31,7 +31,9 @@ You will be asked during the install to authorize installation, at this point yo
 
 Docker installation instructions for Windows are available at [https://docs.docker.com/desktop/install/windows-install/](https://docs.docker.com/desktop/install/windows-install/)
 
-> Note: Installation requires elevated priviledge, so you should see the UAC prompt unless you ran the installer as an administrator.  
+> **Note**
+> Installation requires elevated privilege, so you should see the UAC prompt unless you ran the installer as an administrator.  
+
 Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
 If you're using an older version of Windows or Windows 10 Home, you might need to use "Docker Toolbox" instead of Docker Desktop. However, Docker Desktop is the recommended version for newer systems, as it provides a more integrated and user-friendly experience.
 </details>
