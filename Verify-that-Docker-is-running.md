@@ -6,11 +6,9 @@ You can do a quick test to see if docker is running by typing the following comm
 docker run hello-world
 ```
 
-NB: If you are using linux and you get a permission error, you may need to run this command with sudo:
-
-```sh
-sudo docker run hello-world
-```
+> **Note**
+> If you are using linux and you get a permission error, you may need to run this command using sudo:
+> `sudo docker run hello-world`
 
 This command will download a small docker image (called hello-world) and run it.
 
