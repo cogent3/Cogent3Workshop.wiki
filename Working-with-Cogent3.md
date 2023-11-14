@@ -15,7 +15,7 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 1. Note that the sample notebook includes a cell that imports cogent3, and prints out it's version.  If you can run that cell without error, then you have successfully configured your environment and are ready for the workshop.
 ![[container_notebook.png]]
 
-## Sending a file to your container
+## Sending a file to the Cogent3 environment
 
-Now you can [[Send files to your container]] to work with.
+Now you can [[Send files to the Cogent3 environment]] to work with.
 

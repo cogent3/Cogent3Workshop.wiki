@@ -17,4 +17,4 @@ You will need to install [Docker Desktop](https://www.docker.com/products/docker
 
 5. [[Working with Cogent3]]
 
-
+6. [[Send files to the Cogent3 environment]]
