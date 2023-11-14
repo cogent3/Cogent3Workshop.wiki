@@ -17,5 +17,5 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 
 ## Sending a file to your container
 
-Now you can [[send files to your container]] to work with.
+Now you can [[Send files to your container]] to work with.
 
