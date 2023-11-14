@@ -1,6 +1,7 @@
 ### Install Docker
 
-Note you do not need to sign in to Docker Hub to use Docker Desktop.  You can click on "Skip for now" to skip the step where the Docker Desktop askes you to set up an account.  A dockerHub account is not necessary for this workshop.  You can create one later if you ever want to publish docker images on dockerHub.
+> **Note**
+> You do not need to sign in to Docker Hub to use Docker Desktop.  You can click on "Skip for now" to skip the step where the Docker Desktop askes you to set up an account.  A dockerHub account is not necessary for this workshop.  You can create one later if you ever want to publish docker images on dockerHub.
 
 <details><summary><strong>Installing on macOS</strong></summary> 
 ---
@@ -13,8 +14,11 @@ Note you do not need to sign in to Docker Hub to use Docker Desktop.  You can cl
 
 Docker installation instructions for macOS are available at [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
 
-> Note: you will have to select different installations if your device is using Apple silicon or Intel chips.
-You will be asked during the install to authorize installation, at this point you will need elevated access rights, either an account with the rights to administer the computer, or controlled privileged access (PAM).
+> **Note**
+> You will have to select different installations if your device is using Apple silicon or Intel chips.
+
+> **Warning**
+> You will be asked during the install to authorize installation, at this point you will need elevated access rights, either an account with the rights to administer the computer, or controlled privileged access (PAM).
 
 ---
 </details>
@@ -31,11 +35,13 @@ You will be asked during the install to authorize installation, at this point yo
 
 Docker installation instructions for Windows are available at [https://docs.docker.com/desktop/install/windows-install/](https://docs.docker.com/desktop/install/windows-install/)
 
-> **Note**
+> **Warning**
 > Installation requires elevated privilege, so you should see the UAC prompt unless you ran the installer as an administrator.  
 
-Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
-If you're using an older version of Windows or Windows 10 Home, you might need to use "Docker Toolbox" instead of Docker Desktop. However, Docker Desktop is the recommended version for newer systems, as it provides a more integrated and user-friendly experience.
+> **Note**
+> Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
+> If you're using an older version of Windows or Windows 10 Home, you might need to use "Docker Toolbox" instead of Docker Desktop. However, Docker Desktop is the recommended version for newer systems, as it provides a more integrated and user-friendly experience.
+
 </details>
 
 <details>
@@ -50,13 +56,15 @@ If you're using an older version of Windows or Windows 10 Home, you might need t
 
 Docker installation instructions for Linux are available at [https://docs.docker.com/desktop/install/linux-install/](https://docs.docker.com/desktop/install/linux-install/)
 
-> Note: On Linux, the Docker daemon binds to a Unix socket instead of a TCP port. By default, that Unix socket is owned by the user root and other users can access it with sudo. For a non-root user to run Docker commands without sudo, the user must be added to the **docker** group.
+> **Warning**
+> On Linux, the Docker daemon binds to a Unix socket instead of a TCP port. By default, that Unix socket is owned by the user root and other users can access it with sudo. For a non-root user to run Docker commands without sudo, the user must be added to the **docker** group.
 
-> To add a user to the **docker** group: 
+To add a user to the **docker** group: 
 ```sh
 sudo usermod -aG docker <username>
 ```
->You will need to log out and log back in for this to take effect.
+
+You will need to log out and log back in for this to take effect.
 </details>
 
 ### Verifying that docker is setup
