@@ -5,7 +5,7 @@
 1. Navigate to the Cogent3_Workshop_2023 folder and select it
 1. Select "Open" to open the folder
 1. Select "Reopen in Container" when prompted, or if that times out you can invoke "reopen in container" from the Remote Explorer menu which can be invoked from the icon at the bottom left of the VS Code window that looks like **≶**.
-![[reopen_in_container.png]]
+![[Reopen_in_container.png]]
 1. VS Code will now build the container and install cogent3 and all of its dependencies.  This may take a few minutes (from 1 to 10 in our experience across a variety of laptops).  It should only be required the first time you open the container in VS Code.
 1. When the container is ready, you will see the remote status (see #1 below) change to Cogent3 Workshop. 
 ![[container_ready.png]] 
