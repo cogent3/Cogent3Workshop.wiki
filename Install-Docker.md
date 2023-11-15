@@ -68,7 +68,7 @@ You will need to log out and log back in for this to take effect.
 
 ### Screencast 
 
-![[linux_install_docker.mp4]]
+https://github.com/cogent3/Cogent3Workshop/wiki/linux_install_docker.mp4
 
 </details>
 
