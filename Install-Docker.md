@@ -65,6 +65,11 @@ sudo usermod -aG docker <username>
 ```
 
 You will need to log out and log back in for this to take effect.
+
+### Screencast 
+
+![[linux_install_docker.mp4]]
+
 </details>
 
 ### Verifying that docker is setup
