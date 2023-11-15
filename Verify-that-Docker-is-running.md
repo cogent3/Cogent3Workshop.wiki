@@ -48,11 +48,12 @@ For more examples and ideas, visit:
 
 Now you have Docker up and running, the next step is to [[install VS Code]]  
 
-### Screencast
+### Screencasts
 
 <details>
 <summary><strong>Verifying that Docker is running on Linux</strong></summary>
 
-![[linux_verify_docker.mp4]]
+
+[![Verifying that Docker is running on Linux](linux_verify_docker.png)](linux_verify_docker.mp4)
 
 </details>

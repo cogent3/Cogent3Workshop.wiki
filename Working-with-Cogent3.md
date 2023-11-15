@@ -19,11 +19,12 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 
 Now you can [[Send files to the Cogent3 environment]] to work with.
 
-### Screencast
+### Screencasts
 
 <details>
 <summary><strong>Working with Cogent3 on Linux</strong></summary>
 
-![[linux_working_with_cogent3.mp4]]
+
+[![Working with Cogent3 on Linux](linux_working_Cogent3.png)](linux_working_Cogent3.mp4)
 
 </details>
