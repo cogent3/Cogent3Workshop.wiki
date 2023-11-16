@@ -21,6 +21,11 @@ Docker installation instructions for macOS are available at [https://docs.docker
 > You will be asked during the install to authorize installation, at this point you will need elevated access rights, either an account with the rights to administer the computer, or controlled privileged access (PAM).
 
 ---
+
+### Screencast 
+
+**COMING SOON**
+
 </details>
 <details>
 <summary><strong>Installing Docker on Windows</strong></summary>
@@ -41,6 +46,10 @@ Docker installation instructions for Windows are available at [https://docs.dock
 > **Note**
 > Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
 > If you're using an older version of Windows or Windows 10 Home, you might need to use "Docker Toolbox" instead of Docker Desktop. However, Docker Desktop is the recommended version for newer systems, as it provides a more integrated and user-friendly experience.
+
+### Screencast 
+
+**COMING SOON**
 
 </details>
 
@@ -68,8 +77,7 @@ You will need to log out and log back in for this to take effect.
 
 ### Screencast 
 
-[![Installing Docker on Linux](linux_install_docker.png)](linux_install_docker.mp4)
-
+**COMING SOON**
 
 </details>
 

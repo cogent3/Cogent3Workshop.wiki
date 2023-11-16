@@ -23,6 +23,12 @@ VS Code is a free, open source, cross platform code editor that is available for
 3. **Open Visual Studio Code**:
    - Navigate to your Applications folder and open Visual Studio Code.
    - Optionally, drag the app icon to your dock for easier access in the future.
+
+
+### Screencast 
+
+**COMING SOON**
+
 </details>
 
 <details>
@@ -36,6 +42,11 @@ VS Code is a free, open source, cross platform code editor that is available for
 1. **Download VS Code**: Visit the [VS Code download page](https://code.visualstudio.com/download).
 
 2. **Install VS Code**: Follow the on-screen instructions in the installer.
+
+### Screencast 
+
+**COMING SOON**
+
 </details>
 <details>
 <summary><strong>Installing VS Code on Linux</strong></summary>
@@ -71,9 +82,11 @@ VS Code is a free, open source, cross platform code editor that is available for
 > **Note**
 > The above instructions are tailored for Ubuntu-based distributions. If you're using a different Linux distribution, you might need to adjust package manager commands accordingly (e.g., `yum` for CentOS or `dnf` for Fedora).
 
-### Screencast
 
-[![Installing VS Code on Linux](linux_install_code.png)](linux_install_code.mp4)
+### Screencast 
+
+**COMING SOON**
+
 </details>
 
 Once VS Code is installed you are ready to [[download the Cogent3 environment]]

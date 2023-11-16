@@ -21,10 +21,5 @@ Now you can [[Send files to the Cogent3 environment]] to work with.
 
 ### Screencasts
 
-<details>
-<summary><strong>Working with Cogent3 on Linux</strong></summary>
+**COMING SOON**
 
-
-[![Working with Cogent3 on Linux](linux_working_Cogent3.png)](linux_working_Cogent3.mp4)
-
-</details>
