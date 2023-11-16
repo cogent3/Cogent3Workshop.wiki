@@ -1,0 +1,1 @@
+Any questions about computer setup, please leave in [the discussions thread for computer setup](https://github.com/cogent3/Cogent3Workshop/discussions/8)
