@@ -18,7 +18,7 @@ Great question! See [[Workshop Content]] for details on what will be covered.
 
 ## Will the workshop be offered for remote participants?
 
-We do not plan to do this. But if enough people indicate this is what they want, we will reconsider! So please fill in the [workshop format](https://github.com/cogent3/Cogent3Workshop/discussions/9) poll.
+👍! Check back for the zoom link on the day.
 
 ## Registering for the workshop
 
