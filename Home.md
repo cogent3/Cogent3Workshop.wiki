@@ -1,5 +1,7 @@
 # *Data Wrangling with Cogent3* Workshop 2023
 
+## Signup to GitHub
+
 If you don't have an account on [GitHub](https://github.com/) yet, please create one. That way, you can create issues, post on discussions, etc…
 
 ## What will be covered in the workshop?
