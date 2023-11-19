@@ -10,7 +10,7 @@ Understanding the Critical Impact of Experimental Design
 Efficient Strategies for Data Retrieval from Sequence Data Sources.
 
 - How to download a collection of GenBank sequences using a list of their identifiers.
-- Discover how to retrieve valuable data, including alignments, from Ensembl using the command line with EnsemblLite[^1].
+- Discover how to retrieve valuable data, including alignments, from Ensembl using the command line with EnsemblLite.
 
 ### 3. Data Exploration and Pipeline Development:
 Building Robust Data-Wrangling Pipelines
@@ -23,5 +23,3 @@ Practical Problem-Solving with `cogent3`
 
 - Engage in hands-on problem-solving with a real-world scenario using `cogent3`.
 - Apply knowledge from the workshop to devise and implement custom solutions using `cogent3`.
-
-[^1]: `EnsemblLite` is still in active development!
