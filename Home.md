@@ -33,3 +33,7 @@ University of Tasmania, Sandy Bay campus.
 ## What do I need to do BEFORE I arrive?
 
 Set up your computer! See the [[Computer Setup]] page.
+
+## Post-Workshop Survey
+
+Please help us improve the quality of the workshop by filling in the linked [post-workshop survey](https://forms.gle/1zvBPbyjbUNJY4gY6).
