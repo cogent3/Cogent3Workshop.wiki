@@ -34,6 +34,7 @@ In this section, we will take a close look at the data obtained from a publicati
     - For one study, alignments of each locus are stored in the same format. 
 
   - The difficulty when parsing the data
+
       Some files did not follow the definition of formats indicated by the file extension. Take the Phylip format as an example:   
 
     - strict Phylip format definition (from [PHYLIP documentation](http://home.cc.umanitoba.ca/~psgendb/doc/Phylip/main.html#description)):  
