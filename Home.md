@@ -28,8 +28,6 @@ Registration is free. Please [complete the registration form](https://forms.gle/
 
 Room 329, Maths and Physics, University of Tasmania (Sandy Bay campus).
 
-**Room to be determined.**
-
 ## What do I need to do BEFORE I arrive?
 
 Set up your computer! See the [[Computer Setup]] page.
