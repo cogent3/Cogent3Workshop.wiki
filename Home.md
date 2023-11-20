@@ -1,5 +1,9 @@
 # *Data Wrangling with Cogent3* Workshop 2023
 
+## Signup to GitHub
+
+If you don't have an account on [GitHub](https://github.com/) yet, please create one. That way, you can create issues, post on discussions, etc…
+
 ## What will be covered in the workshop?
 
 Great question! See [[Workshop Content]] for details on what will be covered.
@@ -14,7 +18,7 @@ Great question! See [[Workshop Content]] for details on what will be covered.
 
 ## Will the workshop be offered for remote participants?
 
-We do not plan to do this. But if enough people indicate this is what they want, we will reconsider! So please fill in the [workshop format](https://github.com/cogent3/Cogent3Workshop/discussions/9) poll.
+👍! Check back for the zoom link on the day.
 
 ## Registering for the workshop
 
