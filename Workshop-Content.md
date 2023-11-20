@@ -4,13 +4,13 @@ This workshop consists of four sections.
 Understanding the Critical Impact of Experimental Design
 
 - How do different properties of sequence data influence method development and subsequent conclusions drawn from experiments?
-- Exploring other key considerations in experimental design and their ramifications on data analysis and interpretation.
+- Exploring other key considerations in experimental design.
 
 ### 2. Getting Data:
 Efficient Strategies for Data Retrieval from Sequence Data Sources.
 
 - How to download a collection of GenBank sequences using a list of their identifiers.
-- Discover how to retrieve valuable data, including alignments, from Ensembl using the command line with EnsemblLite.
+- How to retrieve valuable data, including alignments, from Ensembl using the command line with EnsemblLite.
 
 ### 3. Data Exploration and Pipeline Development:
 Building Robust Data-Wrangling Pipelines
