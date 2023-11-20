@@ -25,9 +25,9 @@ VS Code is a free, open source, cross platform code editor that is available for
    - Optionally, drag the app icon to your dock for easier access in the future.
 
 
-### Screencast 
+### Download Screencast 
 
-**COMING SOON**
+[![Installing VS Code on Mac](mac_install_code.png)](mac_install_code.mp4)
 
 </details>
 

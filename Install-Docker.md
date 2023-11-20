@@ -3,7 +3,7 @@
 > **Note**
 > You do not need to sign in to Docker Hub to use Docker Desktop.  You can click on "Skip for now" to skip the step where the Docker Desktop askes you to set up an account.  A dockerHub account is not necessary for this workshop.  You can create one later if you ever want to publish docker images on dockerHub.
 
-<details><summary><strong>Installing on macOS</strong></summary> 
+<details><summary><strong>Installing Docker on Mac</strong></summary> 
 ---
 
 ### System Requirements:
@@ -12,7 +12,7 @@
 - macOS must be version 10.14 or newer.
 - VirtualBox prior to version 4.3.30 must not be installed.
 
-Docker installation instructions for macOS are available at [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
+Docker installation instructions for Mac are available at [https://docs.docker.com/desktop/install/mac-install/](https://docs.docker.com/desktop/install/mac-install/)
 
 > **Note**
 > You will have to select different installations if your device is using Apple silicon or Intel chips.
@@ -22,9 +22,9 @@ Docker installation instructions for macOS are available at [https://docs.docker
 
 ---
 
-### Screencast 
+### Download Screencast 
 
-**COMING SOON**
+[![Installing Docker on Mac](mac_install_docker.png)](mac_install_docker.mp4)
 
 </details>
 <details>
@@ -76,7 +76,6 @@ sudo usermod -aG docker <username>
 You will need to log out and log back in for this to take effect.
 
 ### Download Screencast 
-
 
 [![Installing Docker on Linux](linux_install_docker.png)](linux_install_docker.mp4)
 

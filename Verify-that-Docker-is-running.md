@@ -47,6 +47,14 @@ For more examples and ideas, visit:
 ### Download Screencasts 
 
 <details>
+<summary><strong>Verifying that Docker is running on Mac</strong></summary>
+
+
+[![Verifying that Docker is running on Mac](mac_verify_docker.png)](mac_verify_docker.mp4)
+
+</details>
+
+<details>
 <summary><strong>Verifying that Docker is running on Linux</strong></summary>
 
 

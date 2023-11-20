@@ -17,6 +17,12 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 
 ### Download Screencasts
 
+<details>
+<summary><strong>Working with Cogent3 on Mac</strong></summary>
+
+[![Working with Cogent3 on Mac](mac_working_Cogent3.png)](mac_working_Cogent3.mp4)
+
+</details>
 
 <details>
 <summary><strong>Working with Cogent3 on Linux</strong></summary>
