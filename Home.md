@@ -26,7 +26,7 @@ Registration is free. Please [complete the registration form](https://forms.gle/
 
 ## Physical location - where do I go?
 
-University of Tasmania, Sandy Bay campus.
+Room 329, Maths and Physics, University of Tasmania (Sandy Bay campus).
 
 **Room to be determined.**
 
