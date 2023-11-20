@@ -18,7 +18,7 @@ Great question! See [[Workshop Content]] for details on what will be covered.
 
 ## Will the workshop be offered for remote participants?
 
-👍! [**Zoom link:**](https://anu.zoom.us/j/83542754038?pwd=aXFnbEVaQ25jRmFhRzlhL2E3WjE4Zz09)
+👍!  Via the same zoom meeting as in person attendees: [**Zoom link:**](https://anu.zoom.us/j/83542754038?pwd=aXFnbEVaQ25jRmFhRzlhL2E3WjE4Zz09)
 
 ## Registering for the workshop
 
