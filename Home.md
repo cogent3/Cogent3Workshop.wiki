@@ -14,11 +14,11 @@ Great question! See [[Workshop Content]] for details on what will be covered.
 
 **The location:** Room 329, Maths and Physics, U. Tasmania (Sandy Bay campus).
 
-**Zoom link:** to be posted..
+[**Zoom link:**](https://anu.zoom.us/j/89422381658?pwd=NWNLSVNaYThHUzNqL01HTDhKenBVZz09)
 
 ## Will the workshop be offered for remote participants?
 
-👍! Check back for the zoom link on the day.
+👍! [**Zoom link:**](https://anu.zoom.us/j/89422381658?pwd=NWNLSVNaYThHUzNqL01HTDhKenBVZz09)
 
 ## Registering for the workshop
 
