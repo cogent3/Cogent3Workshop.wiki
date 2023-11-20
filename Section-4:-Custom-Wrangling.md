@@ -18,7 +18,7 @@ In this section, we will take a close look at the data obtained from a publicati
 
      Each data set consists of alignments of different, homologous genes. To link two measures, the alignment for a single locus and the corresponding site-saturation measure are needed in the files below:  
 
-      1. Compressed file of alignments -- for developing the novel model-based measure of the phylogenetic inference limit. In the next part, I will demonstrate how to read this file and tackle the unexpected format indicated by the file extension. Consequently, the phylogenetic models can be estimated based on these alignments.  
+      1. Compressed file of alignments -- for developing the novel model-based measure of the phylogenetic inference limit. In the next part, I will demonstrate how to read this file and tackle the unexpected format indicated by the file extension. Consequently, the phylogenetic models can be estimated based on these alignments, which makes the development of the phylogenetic method possible.  
       
          <img width="600" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/49380f17-341f-40a9-9ac3-cab8f191eab9)>
 
