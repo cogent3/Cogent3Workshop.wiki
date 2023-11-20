@@ -75,7 +75,7 @@ sudo usermod -aG docker <username>
 
 You will need to log out and log back in for this to take effect.
 
-### Screencast 
+### Download Screencast 
 
 
 [![Installing Docker on Linux](linux_install_docker.png)](linux_install_docker.mp4)

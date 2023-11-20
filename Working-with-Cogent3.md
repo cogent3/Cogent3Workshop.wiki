@@ -15,7 +15,7 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 1. Note that the sample notebook includes a cell that imports cogent3, and prints out it's version.  If you can run that cell without error, then you have successfully configured your environment and are ready for the workshop.
 ![[container_notebook.png]]
 
-### Screencasts
+### Download Screencasts
 
 
 <details>

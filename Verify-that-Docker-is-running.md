@@ -44,7 +44,7 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
 
-### Screencasts 
+### Download Screencasts 
 
 <details>
 <summary><strong>Verifying that Docker is running on Linux</strong></summary>
