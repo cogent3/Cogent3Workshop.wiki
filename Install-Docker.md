@@ -77,7 +77,8 @@ You will need to log out and log back in for this to take effect.
 
 ### Screencast 
 
-**COMING SOON**
+
+[![Installing Docker on Linux](linux_install_docker.png)](linux_install_docker.mp4)
 
 </details>
 
