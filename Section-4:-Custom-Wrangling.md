@@ -22,29 +22,36 @@ For this section, we will focus on one the phylip alignments from one study and 
 The alignments were stored and downloaded as a compressed file. The key issue was that some files did not follow the PHYLIP format definition, as indicated by the file extension (.phy). For example, the strict PHYLIP format definition from the [PHYLIP documentation](http://home.cc.umanitoba.ca/~psgendb/doc/Phylip/main.html#description) requires that files:  
 - begins with a line indicating the number of taxa and sequence length  
 - restricts 10 characters for the taxa names with blanks filled  
-- the sequence can continue for more than one line
+- the sequence can continue for more than one line  
 
-Here is an example of one of the incorrectly formatted files from the study 😞😢😭
+Here is an example of one of the incorrectly formatted files from the study 😞😢😭:  
 
-<img width="400" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/967e06fa-c5ac-457f-b5ed-aff8f0f0473f>
+<img width="400" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/967e06fa-c5ac-457f-b5ed-aff8f0f0473f>  
 
-<detail><summary>What property of the PHYLIP definition is violated here?</summary>
-The taxa names exceed the 10 character restriction!
-</detail>
+The taxa names exceed the 10 character restriction, and therefore violate the strict PHYLIP requirements
 
+<details><summary>So why is this an issue for data analysis?</summary>
+<br>
 🚨 When attempting to load this using a PHYLIP parser, you are very likely to encounter an error 🚨
+<br>
+</details>
 
 ## Demo for parsing bad Phylip by creating a Cogent3 App
 
 <img width="600" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/49380f17-341f-40a9-9ac3-cab8f191eab9)>
-  To achieve the workflow in section 2, we need a customised function to load the bad Phylip formats. After that, the phylogenetic models can be estimated on all alignments sequentially by the feature of the Cogent3 App.
+
+This is the workflow is an overview of constructing Cogent3 apps. 
+
+The goal of this section is to **construct an app** that achieves:
+1. Loading incorrectly formatted Phylip alignments
+2. Sequentially estimate phylogenetic models 
  
-  An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent3Workshop/files/13385311/phy_data.zip)
+An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent3Workshop/files/13385311/phy_data.zip)
 
 
 - [ ] Step1: Write Python function to read relaxed Phylip format with key components:
 
-   1.  read the first line to get the indicated num. taxa and seq. length
+   1. read the first line to get the indicated num. taxa and seq. length
    2. read taxa names preceding the first several lines
    3. concatenate the sequences following the names
 
