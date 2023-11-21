@@ -1,31 +1,20 @@
-In this section, we will take a close look at the data obtained from a publication. The first two parts will introduce the background behind data wrangling and the issue of unexpected file format. All these experiences will then be secured in the last part by using Cogent3 Apps.
+In this section, we will take a close look at the data used from a publication. The first two parts will introduce the background behind data wrangling and the issues of unexpected file formats. All these experiences will then be addressed in the last part by using Cogent3 Apps.
 
-# Aims of the data sampling
+## Aims of the data sampling
 
-  - the nature of the problem
+### The data sets
 
-    In my study, the published data sets were required for developing my novel model-based measure for phylogenetic inference limit. Divergent sequences in these published data have been curated to develop the measure of site-saturation (paper URL: https://pubmed.ncbi.nlm.nih.gov/34508605/). It was believed that the statistical test associated with this measure could detect the limit of inference. Therefore, I want to investigate the relationship between my measure of the limit of inference and the site-saturation measure using the same data sets in the paper provided. 
+For my (Yapeng) study, I needed to use published data sets for developing my novel model-based measure for phylogenetic inference limits in relation to site-saturation. (More information will be provided in my Phylomania talk this week!)
 
+Divergent sequences in these published data have been previously obtained and curated to develop the measure of site-saturation [(Duchêne et al. 2022)](https://pubmed.ncbi.nlm.nih.gov/34508605/). 
 
-       
-  - the information required
-  
-     The original data sets cited in the above paper are necessary to inspect the behaviours of the published site-saturation measurement and mine. In order to reveal the distribution of site-saturation measurement extensively, I want data sets spanning in a gradient of site-saturation. 
+In total, there are six alignments from six previous studies all with different formats (fasta, NEXUS, phylip) and different levels of site-saturation required for my method development:
 
-      <img width="600" alt="image" src="https://github.com/cogent3/Cogent3Workshop/assets/88304818/047e4423-11c4-4d07-b5db-475a94d1629c">
+<img width="600" alt="image" src="https://github.com/cogent3/Cogent3Workshop/assets/88304818/047e4423-11c4-4d07-b5db-475a94d1629c">
 
+For this section, we will focus on one the phylip alignments from one study and the issues associated with it. 
 
-
-     Each data set consists of alignments of different, homologous genes. To link two measures, the alignment for a single locus and the corresponding site-saturation measure are needed in the files below:  
-
-      1. Compressed file of alignments -- for developing the novel model-based measure of the phylogenetic inference limit. In the next part, I will demonstrate how to read this file and tackle the unexpected format indicated by the file extension. Consequently, the phylogenetic models can be estimated based on these alignments, which makes the development of the phylogenetic method possible.  
-      
-         <img width="600" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/49380f17-341f-40a9-9ac3-cab8f191eab9)>
-
-         
-
-      2. Statistics of site-saturation -- the existing measure of site-saturation. The retrieving will not be covered in this demonstration.  
-      
+<img width="600" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/49380f17-341f-40a9-9ac3-cab8f191eab9)>
 
 # Parsing the alignments files     
 
