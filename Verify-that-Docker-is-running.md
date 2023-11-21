@@ -50,7 +50,7 @@ For more examples and ideas, visit:
 <summary><strong>Verifying that Docker is running on Mac</strong></summary>
 
 
-[![Verifying that Docker is running on Mac](mac_verify_docker.png)](mac_verify_docker.mp4)
+[![Verifying that Docker is running on Mac](screencasts/mac_verify_docker.png)](screencasts/mac_verify_docker.mp4)
 
 </details>
 
@@ -58,7 +58,7 @@ For more examples and ideas, visit:
 <summary><strong>Verifying that Docker is running on Linux</strong></summary>
 
 
-[![Verifying that Docker is running on Linux](linux_verify_docker.png)](linux_verify_docker.mp4)
+[![Verifying that Docker is running on Linux](screencasts/linux_verify_docker.png)](screencasts/linux_verify_docker.mp4)
 
 </details>
 

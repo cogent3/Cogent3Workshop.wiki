@@ -24,7 +24,7 @@ Docker installation instructions for Mac are available at [https://docs.docker.c
 
 ### Download Screencast 
 
-[![Installing Docker on Mac](mac_install_docker.png)](mac_install_docker.mp4)
+[![Installing Docker on Mac](screencasts/mac_install_docker.png)](screencasts/mac_install_docker.mp4)
 
 </details>
 <details>
@@ -77,7 +77,7 @@ You will need to log out and log back in for this to take effect.
 
 ### Download Screencast 
 
-[![Installing Docker on Linux](linux_install_docker.png)](linux_install_docker.mp4)
+[![Installing Docker on Linux](screencasts/linux_install_docker.png)](screencasts/linux_install_docker.mp4)
 
 </details>
 
