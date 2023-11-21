@@ -259,9 +259,9 @@ dp.show(width=500, height=500)
 
   ##### How can we quantify our confidence in orthology?
 
-  When comparing sequences, a fundamental question arises: what's the probability of obtaining a similarity score purely by chance? [Karlin and Altschul (1990)](https://pubmed.ncbi.nlm.nih.gov/2315319/) derived the theoretical null distribution of local alignment scores[^1], enabling the calculation of the probability of a score equal to or higher than the obtained score (a p-value). This theory forms the basis of the BLAST algorithms.
+  When comparing sequences, a fundamental question arises: what's the probability of obtaining a similarity score purely by chance? [Karlin and Altschul (1990)](https://pubmed.ncbi.nlm.nih.gov/2315319/) derived the theoretical null distribution of local alignment scores<sup>[1](#myfootnote1)</sup>, enabling the calculation of the probability of a score equal to or higher than the obtained score (a p-value). This theory forms the basis of the BLAST algorithms.
 
-  We can directly use this theory to calculate the probability that the observed similarity between two sequences is due to chance. Inside the script `filter.py`[^3] are a few functions that implement this logic. One of them is `theoretical_null_filter()`, an app that filters a `SequenceCollection` based on the theoretical null distribution, retaining only the sequences that satisfy a threshold of probability of being related![^2]
+  We can directly use this theory to calculate the probability that the observed similarity between two sequences is due to chance. Inside the script `filter.py`<sup>[2](#myfootnote2)</sup> are a few functions that implement this logic. One of them is `theoretical_null_filter()`, an app that filters a `SequenceCollection` based on the theoretical null distribution, retaining only the sequences that satisfy a threshold of probability of being related!<sup>[3](#myfootnote3)</sup>
 
   To use `theoretical_null_filter()`, we need to set a reference sequence for comparison against all other sequences. Here, let's choose E. coli as the reference. Additionally, we'll specify a desired p-value threshold.
 
@@ -482,6 +482,8 @@ Conveniently, failures do not cause the whole pipeline to fail. Importantly, the
   ```
 Look inside the output directory to see the results of the pipeline run. In addition to the "curated" data, there is a directory with a detailed file for all failures. There is a directory that collects the log files, take a look at these to see a summary of the pipeline. It provides all the information needed to recreate the exact apps and the exact pipeline you ran, i.e., it is reproducible! 🎉
 
-[^1]: The theorem assumes that nucleotides in the sequence are independent and identically distributed variables! Something that is not true for real sequences.
-[^3]: Functions in the `filter.py` script are not yet part of the `cogent3` package as they are still in development. Use at your own risk!
-[^2]: This approach works best for sequences with a reasonably even distribution of nucleotides. For sequences with a skewed nucleotide composition, using numerical simulation to generate the null is a better approach, see `empirical_null_filter`!
+<a name="myfootnote1">1</a>: The theorem assumes that nucleotides in the sequence are independent and identically distributed variables! Something that is not true for real sequences.
+
+<a name="myfootnote2">2</a>: Functions in the `filter.py` script are not yet part of the `cogent3` package as they are still in development. Use at your own risk!
+
+<a name="myfootnote3">3</a>: This approach works best for sequences with a reasonably even distribution of nucleotides. For sequences with a skewed nucleotide composition, using numerical simulation to generate the null is a better approach, see `empirical_null_filter`!
