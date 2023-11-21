@@ -6,7 +6,7 @@ Understanding the Critical Impact of Experimental Design
 - How do different properties of sequence data influence method development and subsequent conclusions drawn from experiments?
 - Exploring other key considerations in experimental design.
 
-### 2. Getting Data:
+### [2. Getting Data:](https://github.com/cogent3/Cogent3Workshop/wiki/Section-2:-Getting-Data-%F0%9F%AB%B4%F0%9F%92%BE)
 Efficient Strategies for Data Retrieval from Sequence Data Sources.
 
 - How to download a collection of GenBank sequences using a list of their identifiers.
