@@ -51,9 +51,12 @@ An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent
 
 - [ ] Step1: Write Python function to read relaxed Phylip format with key components:
 
+<details><summary>Show me the steps:</summary>
+<br>
    1. read the first line to get the indicated num. taxa and seq. length
    2. read taxa names preceding the first several lines
    3. concatenate the sequences following the names
+</details>  
 
 - [ ] Step2: Wrap the function into C3 App, by using the decorator `@define_app(app_type=LOADER)`.
    
@@ -61,7 +64,8 @@ An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent
 
 - [ ] Step3: Construct the whole phylogenetic analysis with the composable apps. 
 
-
+<details><summary>Show me the code:</summary>
+<br>
 ```
 from cogent3 import open_data_store, get_app
 
@@ -82,6 +86,6 @@ writer = get_app("write_db", data_store=out_dstore) # the function to write esti
 # construct the whole process of the phylogenetic analysis 
 process= loader + model + writer
 process.apply_to(ds[:5]) # fine to change the number it applied to 
+```  
 
-     
-```   
+</details>
