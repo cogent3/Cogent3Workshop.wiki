@@ -16,7 +16,7 @@ Efficient Strategies for Data Retrieval from Sequence Data Sources.
 - How to download a collection of GenBank sequences using a list of their identifiers.
 - How to retrieve valuable data, including alignments, from Ensembl using the command line with EnsemblLite.
 
-### 3. Data Exploration and Pipeline Development:
+### [3. Data Exploration and Pipeline Development:](https://github.com/cogent3/Cogent3Workshop/wiki/Section-3:-The-road-from-orthologs-to-alignment)
 Building Robust Data-Wrangling Pipelines
 
 - Develop strategies for data exploration, and learn how to use the outcomes of data exploration for the construction of well-informed data-wrangling pipelines.
