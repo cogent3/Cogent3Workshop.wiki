@@ -10,6 +10,6 @@
 
 
 * [[Workshop Content]]
-  * [[Section 2: Getting Data ]]
-  * [[Section 3: The road from orthologs to alignment]]
-  * [[Section 4: Custom Wrangling]]
+  * [[Section 2 Getting Data ]]
+  * [[Section 3 The road from orthologs to alignment]]
+  * [[Section 4 Custom Wrangling]]
