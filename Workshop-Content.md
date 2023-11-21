@@ -1,7 +1,11 @@
 This workshop consists of four sections. 
 
 ### 1. Issues in Experimental Design:
-Understanding the Critical Impact of Experimental Design
+
+> **Note**
+> There is no separate wiki page for this section.
+
+Understanding the Critical Impact of Experimental Design. 
 
 - How do different properties of sequence data influence method development and subsequent conclusions drawn from experiments?
 - Exploring other key considerations in experimental design.
