@@ -51,7 +51,7 @@ The following sections include screen casts which show the process of retrieving
 
 <details><summary><h4>Downloading sequences via figshare 🍓</h4></summary>
 
-[figshare.mp4] 
+https://github.com/cogent3/Cogent3Workshop/assets/36436914/6d95d7cc-f9b7-4a0e-a446-d98e2003aaaf
 
 One approach is to access the raw sequencing data via the figshare data repository. This way requires downloading the supplementary information (.docx) from the paper, navigating to the GitHub page using the link in the document, then to figshare using the link on the GitHub page... a bit convoluted.
 
@@ -59,7 +59,7 @@ Then, the compressed sequence file was downloaded and attempted to be extracted.
 </details>
 <details><summary><h4>Downloading sequences via Python script 🐍</summary>
 
-[script.mp4]
+https://github.com/cogent3/Cogent3Workshop/assets/36436914/2e4d919e-77db-4c8e-a261-a76f4634cdca
 
 This approach involves cloning the repository and running the `fetch_genbank.py` script given a list of IDs in `refsoil_id.txt`. In the screen cast, you will see me (Fred) attempt to debug the (mainly python2-related) issues that arise.  
 
@@ -81,7 +81,8 @@ Although promising and easy to use, it is restricted to downloading data hosted 
 
 ##### 🌐 Batch Entrez (browser download)
 
-[batch.mp4]
+https://github.com/cogent3/Cogent3Workshop/assets/36436914/ad73a350-125c-4564-a63c-d03ec89905f5
+
 
 The best point-and-click option is to use the browser-based [Batch Entrez](https://www.ncbi.nlm.nih.gov/sites/batchentrez) tool. You can simply upload a list of accession IDs (i.e. `refsoil_ids.txt`) and download the GenBank files in bulk. 
 
