@@ -12,35 +12,31 @@ In total, there are six alignments from six previous studies all with different 
 
 <img width="600" alt="image" src="https://github.com/cogent3/Cogent3Workshop/assets/88304818/047e4423-11c4-4d07-b5db-475a94d1629c">
 
-For this section, we will focus on one the phylip alignments from one study and the issues associated with it. 
+For this section, we will focus on one the phylip alignments from one study and the issues associated with it.   
+
+
+## Parsing the alignments files     
+
+### The properties of PHYLIP alignments
+
+The alignments were stored and downloaded as a compressed file. The key issue was that some files did not follow the PHYLIP format definition, as indicated by the file extension (.phy). For example, the strict PHYLIP format definition from the [PHYLIP documentation](http://home.cc.umanitoba.ca/~psgendb/doc/Phylip/main.html#description) requires that files:  
+- begins with a line indicating the number of taxa and sequence length  
+- restricts 10 characters for the taxa names with blanks filled  
+- the sequence can continue for more than one line
+
+Here is an example of one of the incorrectly formatted files from the study 😞😢😭
+
+<img width="400" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/967e06fa-c5ac-457f-b5ed-aff8f0f0473f>
+
+<detail><summary>What property of the PHYLIP definition is violated here?</summary>
+The taxa names exceed the 10 character restriction!
+</detail>
+
+🚨 When attempting to load this using a PHYLIP parser, you are very likely to encounter an error 🚨
+
+## Demo for parsing bad Phylip by creating a Cogent3 App
 
 <img width="600" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/49380f17-341f-40a9-9ac3-cab8f191eab9)>
-
-# Parsing the alignments files     
-
-  - The properties of alignments files 
-    - Alignment formats are inconsistent across different studies. (e.g. fasta, NEXUS, Phylip) 
-    - For one study, alignments of each locus are stored in the same format. 
-
-  - The difficulty when parsing the data
-
-      Some files did not follow the definition of formats indicated by the file extension. Take the Phylip format as an example:   
-
-    - strict Phylip format definition (from [PHYLIP documentation](http://home.cc.umanitoba.ca/~psgendb/doc/Phylip/main.html#description)):  
-        - begins with a line indicating the number of taxa and sequence length 
-        - restricts 10 characters for the taxa names with blanks filled
-        - the sequence can continue for more than one line
-        
-    - an example of bad Phylip  😞😢😭
-       
-      <img width="400" alt="image" src=https://github.com/cogent3/Cogent3Workshop/assets/88304818/967e06fa-c5ac-457f-b5ed-aff8f0f0473f>
-
-
-        - more characters for the taxa names with blanks  
-        Hence, an error message will be reported when running the strict Phylip parser.  
-  
-
-# Demo for parsing bad Phylip by creating a Cogent3 App
   To achieve the workflow in section 2, we need a customised function to load the bad Phylip formats. After that, the phylogenetic models can be estimated on all alignments sequentially by the feature of the Cogent3 App.
  
   An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent3Workshop/files/13385311/phy_data.zip)
