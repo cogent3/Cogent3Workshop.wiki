@@ -132,4 +132,6 @@ $ python download_genbank.py -p refsoil_id.txt -o refsoil -l 20
 
 #### 🇪❗Retrieving data from Ensembl with EnsemblLite
 
-- [ ] To add
+This a joint effort by the Cogent3 team and the Ensembl Infrastructure team. Tragically, this is not yet ready for use! But I will demonstrate some of the features and explain the model behind it and where we are heading with it.
+
+But here's the link to the [EnsemblLite GitHub repo](https://github.com/cogent3/EnsemblLite) so you can keep track of our progress and even sign up to be a tester!
