@@ -1,5 +1,3 @@
-# Section 3
-
 ### Data
 
 - Workshop data available [here](https://www.dropbox.com/scl/fi/gse156zgu4sl5u86s21on/LO3.zip?rlkey=asux60jp8p1hpkbkjf8a98r3o&dl=0) (link takes you to dropbox)
