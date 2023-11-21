@@ -1,5 +1,3 @@
-## Getting data 🫴💾
-
 In comparative genomics and phylogenetics studies, we are often required to use previously published data. However, obtaining the data needed, such as the sequence alignments used in a published paper, may not be straightforward.
 
 In this section, you will use the RefSoil reference database [(Choi et al., 2016)](https://doi.org/10.1038/ismej.2016.168) as an example to explore the various obstacles to reproducibility and data sharing. 
