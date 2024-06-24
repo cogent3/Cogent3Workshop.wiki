@@ -6,7 +6,7 @@ We will be using [Docker](https://www.docker.com) for this workshop.  Docker all
 
 # Development environment 
 
-We will be using Visual Studio code (VS Code).  VS Code is a free, open source, cross platform code editor that is available for MacOS, Windows, and Linux.
+We will be using Visual Studio code (VS Code, [download here](https://code.visualstudio.com)).  VS Code is a free, open source, cross platform code editor that is available for MacOS, Windows, and Linux.
 
  We will be using VS Code to deploy and manage our isolated environment, as well as to write code that will interact with Cogent3
 
